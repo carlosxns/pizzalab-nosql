@@ -9,8 +9,8 @@ load_dotenv()
 # =====================================================================
 # 1. CONFIGURAÇÕES E CREDENCIAIS (Agora protegidas!)
 # =====================================================================
-URL_POSTGRES = os.getenv("URL_SUPABASE")
-URL_MONGO = os.getenv("URL_MONGODB")
+URL_POSTGRES = os.getenv("URL_POSTGRES")
+URL_MONGO = os.getenv("URL_MONGO")
 
 def realizar_migracao():
     try:
