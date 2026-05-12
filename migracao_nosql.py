@@ -1,11 +1,16 @@
+import os
 import psycopg2
 from pymongo import MongoClient
+from dotenv import load_dotenv
+
+# Carrega as senhas ocultas do arquivo .env
+load_dotenv()
 
 # =====================================================================
-# 1. CONFIGURAÇÕES E CREDENCIAIS
+# 1. CONFIGURAÇÕES E CREDENCIAIS (Agora protegidas!)
 # =====================================================================
-URL_POSTGRES = "postgresql://postgres.onjzwnfxoyfmyspunxbg:Tw9risCGZhWqMQQx@aws-1-sa-east-1.pooler.supabase.com:5432/postgres"
-URL_MONGO = "mongodb+srv://carlosxns_db_user:cmtcxkwVbYVRXnxd@pizzalabcluster.kfuzc2w.mongodb.net/"
+URL_POSTGRES = os.getenv("URL_SUPABASE")
+URL_MONGO = os.getenv("URL_MONGODB")
 
 def realizar_migracao():
     try:
